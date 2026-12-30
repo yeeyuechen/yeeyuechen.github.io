@@ -326,10 +326,11 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
   padding-right: 10px;
 }
 .special-task svg { color: var(--deep); }
+.prize-body { padding: var(--pad); }
 .prize-list {
   list-style: none;
   margin: 0;
-  padding: var(--pad) var(--pad) 16px;
+  padding: 0;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
@@ -342,11 +343,13 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
 .prize-list h3 { font-size: clamp(20px, 2.1vw, 24px); }
 .prize-list p { margin-top: 6px; font-size: 15px; }
 .prize-note {
-  padding: 0 var(--pad) var(--pad);
-  color: var(--muted);
+  margin-top: 16px;
+  color: #6b6b6b;
   font-size: 15px;
+  text-align: justify;
   text-wrap: pretty;
 }
+.prize-note strong { color: inherit; }
 .voucher {
   background: var(--tint);
   border: 1px solid #9acbf4;
@@ -407,6 +410,7 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
 }
 @media (max-width: 950px) {
   .prize-list { grid-template-columns: 1fr; }
+  .prize-list .voucher { padding-left: calc(18px - 5px); }
   .prize-list h3 { font-size: 21px; }
 }
 @media (max-width: 800px) {
@@ -458,8 +462,9 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
   .bonus h5 { font-size: 19px; }
   .toolbar h2, .ex-header h2, .prize-header h2 { font-size: 22px; }
   .ex-list li { padding: 12px 0; }
-  .games, .prize-list { padding: 14px; gap: 12px; }
-  .prize-note { --pad: 14px; font-size: 14px; }
+  .games, .prize-body { padding: 14px; }
+  .games, .prize-list { gap: 12px; }
+  .prize-note { margin-top: 14px; font-size: 14px; }
   .machine { --pad: 14px; }
   .prize-list li { padding-block: 16px; }
   .ex-list h3 { font-size: 19px; }
