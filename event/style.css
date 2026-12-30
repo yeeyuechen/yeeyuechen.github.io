@@ -315,6 +315,17 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
 .ex-list p span { display: block; }
 .ex-list strong { margin-left: 4px; color: var(--ink); font-weight: 600; }
 .ex-list p:last-child strong { color: var(--deep); }
+.special-task {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+.special-task h3 {
+  width: fit-content;
+  margin-inline: auto;
+  border-right: 4px solid var(--blue);
+  padding-right: 10px;
+}
+.special-task svg { color: var(--deep); }
 .prize-list {
   list-style: none;
   margin: 0;
